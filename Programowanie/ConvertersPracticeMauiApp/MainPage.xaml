@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConvertersPracticeMauiApp.MainPage"
+             Title=""
+             x:Name="thisPage"
+             BindingContext="{x:Reference thisPage}">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Stepper x:Name="stepper" Minimum="0" Maximum="20" Value="{Binding s}" ></Stepper>
+            <Label Text="" ></Label>
+            <ProgressBar></ProgressBar>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
