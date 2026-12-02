@@ -1,16 +1,65 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:ConvertersPracticeMauiApp.Converters"
              x:Class="ConvertersPracticeMauiApp.MainPage"
              Title=""
              x:Name="thisPage"
              BindingContext="{x:Reference thisPage}">
 
+    <ContentPage.Resources>
+        <converters:CountToProgConverter x:Key="CountToProgConverter" />
+        <converters:TextToBoolConverter x:Key="TextToBoolConverter" />
+        <converters:InvBoolConverter x:Key="InvBoolConverter" />
+        <converters:ZoomToFontConverter x:Key="ZoomToFontConverter" />
+        <converters:PriorToColorConverter x:Key="PriorToColorConverter" />
+        <converters:BoolToTextConverter x:Key="BoolToTextConverter"
+                                        FalseMessage="Wypożyczona"
+                                        TrueMessage="Dostępna" />
+    </ContentPage.Resources>
+
     <ScrollView>
-        <VerticalStackLayout>
-            <Stepper x:Name="stepper" Minimum="0" Maximum="20" Value="{Binding s}" ></Stepper>
-            <Label Text="" ></Label>
-            <ProgressBar></ProgressBar>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Stepper x:Name="stepper" Minimum="0" Maximum="20" Value="0" />
+            <Label Text="{Binding Value, Source={x:Reference stepper}}" />
+            <ProgressBar Progress="{Binding Value, Source={x:Reference stepper}, Converter={StaticResource CountToProgConverter}}" />
+
+            <Editor x:Name="descEditor" Text="" />
+            <Button Text="Wyślij zgłoszenie"
+                    IsEnabled="{Binding Text, Source={x:Reference descEditor}, Converter={StaticResource TextToBoolConverter}}" />
+
+            <Label Text="ul. gruba 3, Kielce" />
+            <StackLayout Orientation="Horizontal">
+                <CheckBox x:Name="addrCheckBox" IsChecked="True" />
+                <Label Text="Użyj zapisanego adresu" VerticalOptions="Center" />
+            </StackLayout>
+            <Editor IsVisible="{Binding IsChecked, Source={x:Reference addrCheckBox}, Converter={StaticResource InvBoolConverter}}" />
+
+            <Slider x:Name="zoomSlider" Minimum="50" Maximum="200" Value="100" />
+            <Label Text="dfsfssfdsdasddfasd"
+                   FontSize="{Binding Value, Source={x:Reference zoomSlider}, Converter={StaticResource ZoomToFontConverter}}" />
+
+            <StackLayout Orientation="Horizontal">
+                <Picker x:Name="priorPicker"
+                        ItemsSource="{Binding Priors}"
+                        SelectedItem="{Binding SelPrior}" />
+                <BoxView WidthRequest="30"
+                         HeightRequest="30"
+                         Color="{Binding SelectedItem, Source={x:Reference priorPicker}, Converter={StaticResource PriorToColorConverter}}" />
+            </StackLayout>
+
+            <CollectionView ItemsSource="{Binding Books}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Orientation="Horizontal" Spacing="10">
+                            <Label Text="{Binding Title}" />
+                            <Label Text="{Binding IsAvailable, Converter={StaticResource BoolToTextConverter}}" />
+                        </StackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
         </VerticalStackLayout>
     </ScrollView>
 

@@ -37,15 +37,41 @@ W szablonie elementu wyświetl tytuł i komunikat „Dostępna” albo „Wypoż
 
 */
 
+using System.Collections.ObjectModel;
+
 namespace ConvertersPracticeMauiApp
 {
+    public class Book
+    {
+        public string Title { get; set; } = string.Empty;
+        public bool IsAvailable { get; set; }
+    }
+
     public partial class MainPage : ContentPage
     {
+        public ObservableCollection<string> Priors { get; set; }
+        public string SelPrior { get; set; }
+
+        public ObservableCollection<Book> Books { get; set; }
+
         public MainPage()
         {
+            Priors = new ObservableCollection<string>()
+            {
+                "Zwykły",
+                "Ważny",
+                "Pilny"
+            };
+            SelPrior = Priors.First();
+
+            Books = new ObservableCollection<Book>()
+            {
+                new Book { Title = "Pan Tadeusz", IsAvailable = true },
+                new Book { Title = "Lalka", IsAvailable = false },
+                new Book { Title = "Krzyżacy", IsAvailable = true }
+            };
+
             InitializeComponent();
         }
-
-
     }
 }

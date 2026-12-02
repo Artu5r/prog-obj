@@ -123,7 +123,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlsMauiApp", "Controls
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderCostCalculatorMauiApp", "OrderCostCalculatorMauiApp\OrderCostCalculatorMauiApp.csproj", "{859AB299-1AAD-4E5F-B8E7-380C83A6D0FE}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zadania", "Zadania", "{6AA2260C-56EB-4362-95CD-25A50DD33639}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "07 Zadania", "07 Zadania", "{6AA2260C-56EB-4362-95CD-25A50DD33639}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingMauiApp", "HotelBookingMauiApp\HotelBookingMauiApp.csproj", "{69F00CC7-F9FD-4E74-B6A5-C4A1CEF88CC7}"
 EndProject
