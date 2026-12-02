@@ -3,45 +3,45 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.3.11312.210
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstConsoleApplication", "FirstConsoleApplication\FirstConsoleApplication.vcxproj", "{BCAF686B-FBF2-4760-8368-0567DC921AB8}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstConsoleApplication", "2023\FirstConsoleApplication\FirstConsoleApplication.vcxproj", "{BCAF686B-FBF2-4760-8368-0567DC921AB8}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VariableConsoleApplication", "VariableConsoleApplication\VariableConsoleApplication.vcxproj", "{23239D39-1E07-4DB2-8FF2-E572740AC57C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VariableConsoleApplication", "2023\VariableConsoleApplication\VariableConsoleApplication.vcxproj", "{23239D39-1E07-4DB2-8FF2-E572740AC57C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 podst", "01 podst", "{CB7E1B3D-E538-4CB3-B406-760D702F1072}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02 instrukcje decyzyjne", "02 instrukcje decyzyjne", "{68543FF1-D100-4D0E-9540-42CD69F84F09}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InstrucionIfConsoleApp", "InstrucionIfConsoleApp\InstrucionIfConsoleApp.vcxproj", "{5795C688-654B-46BE-BAD3-A3F0DB1874EF}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InstrucionIfConsoleApp", "2023\InstrucionIfConsoleApp\InstrucionIfConsoleApp.vcxproj", "{5795C688-654B-46BE-BAD3-A3F0DB1874EF}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopDoWhileConsoleApplication", "LoopConsoleApplication\LoopConsoleApplication.vcxproj", "{5FE86DC1-3EE2-4AD1-AA30-917563CA1251}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopDoWhileConsoleApplication", "2023\LoopConsoleApplication\LoopConsoleApplication.vcxproj", "{5FE86DC1-3EE2-4AD1-AA30-917563CA1251}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopWhileConsoleApplication", "LoopWhileConsoleApplication\LoopWhileConsoleApplication.vcxproj", "{E08820F5-5636-4BD9-9675-55087361CF68}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopWhileConsoleApplication", "2023\LoopWhileConsoleApplication\LoopWhileConsoleApplication.vcxproj", "{E08820F5-5636-4BD9-9675-55087361CF68}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopForConsoleApplication", "LoopForConsoleApplication\LoopForConsoleApplication.vcxproj", "{3DFA9EBC-1472-4AD6-B45A-E832DC4179BE}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LoopForConsoleApplication", "2023\LoopForConsoleApplication\LoopForConsoleApplication.vcxproj", "{3DFA9EBC-1472-4AD6-B45A-E832DC4179BE}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03 kolekcje", "03 kolekcje", "{BAA20ED0-CCB9-481F-8AE6-C5837E38B8A5}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CharactersConsoleApplication", "CharactersConsoleApplication\CharactersConsoleApplication.vcxproj", "{EF7BE7FD-E520-4EBC-A5EF-AD3D401D318B}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CharactersConsoleApplication", "2023\CharactersConsoleApplication\CharactersConsoleApplication.vcxproj", "{EF7BE7FD-E520-4EBC-A5EF-AD3D401D318B}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArrayConsoleApplication", "ArrayConsoleApplication\ArrayConsoleApplication.vcxproj", "{1AFCF6ED-2839-4769-A24C-06FB8E227AC0}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArrayConsoleApplication", "2024\ArrayConsoleApplication\ArrayConsoleApplication.vcxproj", "{1AFCF6ED-2839-4769-A24C-06FB8E227AC0}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04 funkcje", "04 funkcje", "{6C73C94B-8B4D-453E-88D4-353692D5D840}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FunkcjonConsoleApplication", "FunkcjonConsoleApplication\FunkcjonConsoleApplication.vcxproj", "{3B954DDD-54EF-4F9C-B6A5-45ADEEE40E56}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FunkcjonConsoleApplication", "2024\FunkcjonConsoleApplication\FunkcjonConsoleApplication.vcxproj", "{3B954DDD-54EF-4F9C-B6A5-45ADEEE40E56}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "05 wskazniki", "05 wskazniki", "{B503E695-DAD0-4C46-92AE-E70BFC482DE8}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PointersConsoleApplication", "PointersConsoleApplication\PointersConsoleApplication.vcxproj", "{AEA86744-B540-4712-BED4-0464DCB32EC5}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PointersConsoleApplication", "2024\PointersConsoleApplication\PointersConsoleApplication.vcxproj", "{AEA86744-B540-4712-BED4-0464DCB32EC5}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zadania", "Zadania", "{70EE02C0-D611-438E-A8D9-D4F253C7DEE7}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TasksConsoleApplication", "TasksConsoleApplication\TasksConsoleApplication.vcxproj", "{5BBD9C3E-D1F3-4989-9C77-403A5B23D0F6}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TasksConsoleApplication", "2024\TasksConsoleApplication\TasksConsoleApplication.vcxproj", "{5BBD9C3E-D1F3-4989-9C77-403A5B23D0F6}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SnakeConsoleApplication", "SnakeConsoleApplication\SnakeConsoleApplication.vcxproj", "{7A08C50D-2C19-4D91-A328-4785C46866D0}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SnakeConsoleApplication", "2024\SnakeConsoleApplication\SnakeConsoleApplication.vcxproj", "{7A08C50D-2C19-4D91-A328-4785C46866D0}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Task2ConsoleApplication", "Task2ConsoleApplication\Task2ConsoleApplication.vcxproj", "{ABABB46A-71C7-49D4-ADEF-3F835055E2AD}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Task2ConsoleApplication", "2024\Task2ConsoleApplication\Task2ConsoleApplication.vcxproj", "{ABABB46A-71C7-49D4-ADEF-3F835055E2AD}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Task3ConsoleApplication", "Task3ConsoleApplication\Task3ConsoleApplication.vcxproj", "{D695CE50-3D54-4E2B-BE1C-B9E7D1E2CE89}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Task3ConsoleApplication", "2024\Task3ConsoleApplication\Task3ConsoleApplication.vcxproj", "{D695CE50-3D54-4E2B-BE1C-B9E7D1E2CE89}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Strukturalne", "Strukturalne", "{457A8636-94A5-47D1-810F-9D1E62B26B34}"
 EndProject
@@ -49,51 +49,51 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Objektowe", "Objektowe", "{
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 Struktury", "01 Struktury", "{98D321FF-8B23-4EB3-B9A9-8583C2B8DD64}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstStructConsoleApplication", "FirstStructConsoleApplication\FirstStructConsoleApplication.vcxproj", "{3F90850C-B371-483A-8DAC-534A77DAFC81}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstStructConsoleApplication", "2024\FirstStructConsoleApplication\FirstStructConsoleApplication.vcxproj", "{3F90850C-B371-483A-8DAC-534A77DAFC81}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02 Podst Obiektow", "02 Podst Obiektow", "{4E770ADE-636F-4F61-B28B-B82F6BABC5C9}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstObjectConsoleApplication", "FirstObjectConsoleApplication\FirstObjectConsoleApplication.vcxproj", "{8157103A-4A0C-4323-967B-23CE9EFDFA4A}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FirstObjectConsoleApplication", "2024\FirstObjectConsoleApplication\FirstObjectConsoleApplication.vcxproj", "{8157103A-4A0C-4323-967B-23CE9EFDFA4A}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ReadAndToFilesConsoleApplication", "ReadAndToFilesConsoleApplication\ReadAndToFilesConsoleApplication.vcxproj", "{B649C7BE-57B1-4F1C-9460-B9792ADB4CDB}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ReadAndToFilesConsoleApplication", "2024\ReadAndToFilesConsoleApplication\ReadAndToFilesConsoleApplication.vcxproj", "{B649C7BE-57B1-4F1C-9460-B9792ADB4CDB}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StringConsoleApplication", "StringConsoleApplication\StringConsoleApplication.vcxproj", "{C8511AE2-821A-4A00-BFC8-C48477D1C8AA}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StringConsoleApplication", "2024\StringConsoleApplication\StringConsoleApplication.vcxproj", "{C8511AE2-821A-4A00-BFC8-C48477D1C8AA}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InheritanceConsoleApp", "InheritanceConsoleApp\InheritanceConsoleApp.vcxproj", "{ABE44F09-11C5-42E5-8E9D-F442BB05B859}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InheritanceConsoleApp", "2024\InheritanceConsoleApp\InheritanceConsoleApp.vcxproj", "{ABE44F09-11C5-42E5-8E9D-F442BB05B859}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GeometricFigureConsoleApplication", "GeometricFigureConsoleApplication\GeometricFigureConsoleApplication.vcxproj", "{796E1B2C-3E45-43E4-8C8C-ED59C914B996}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GeometricFigureConsoleApplication", "2024\GeometricFigureConsoleApplication\GeometricFigureConsoleApplication.vcxproj", "{796E1B2C-3E45-43E4-8C8C-ED59C914B996}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GeometricFigureV2ConsoleApplication", "GeometricFigureV2ConsoleApplication\GeometricFigureV2ConsoleApplication.vcxproj", "{64A8F0E7-B0AA-47E8-B134-BD6205887C3C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GeometricFigureV2ConsoleApplication", "2024\GeometricFigureV2ConsoleApplication\GeometricFigureV2ConsoleApplication.vcxproj", "{64A8F0E7-B0AA-47E8-B134-BD6205887C3C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Matura", "Matura", "{523DEDBA-BDA8-4605-9EF7-1D39E0B7391D}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2022MajConsoleApplication", "Matura2022MajConsoleApplication\Matura2022MajConsoleApplication.vcxproj", "{0AFB1D71-35DE-4B95-83D1-0CFD3443102B}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2022MajConsoleApplication", "2025\Matura2022MajConsoleApplication\Matura2022MajConsoleApplication.vcxproj", "{0AFB1D71-35DE-4B95-83D1-0CFD3443102B}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2022CzerwiecConsoleApplication", "MaturaSprawdzianConsoleApplication\MaturaSprawdzianConsoleApplication.vcxproj", "{220E1E94-ED70-4FD2-898F-C94290D4A173}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2022CzerwiecConsoleApplication", "2025\MaturaSprawdzianConsoleApplication\MaturaSprawdzianConsoleApplication.vcxproj", "{220E1E94-ED70-4FD2-898F-C94290D4A173}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2024MajConsoleApplication", "Matura2024MajConsoleApplication\Matura2024MajConsoleApplication.vcxproj", "{848FEA2F-474A-4A04-A51F-60983FC4F145}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Matura2024MajConsoleApplication", "2025\Matura2024MajConsoleApplication\Matura2024MajConsoleApplication.vcxproj", "{848FEA2F-474A-4A04-A51F-60983FC4F145}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "C++", "C++", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "C#", "C#", "{6EF0C359-90F8-4A90-B2EC-D076ADD80228}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticalTasksConsoleApp", "PracticalTasksConsoleApp\PracticalTasksConsoleApp.csproj", "{C899878F-F404-4150-A142-1DAFCE9D0738}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticalTasksConsoleApp", "2025\PracticalTasksConsoleApp\PracticalTasksConsoleApp.csproj", "{C899878F-F404-4150-A142-1DAFCE9D0738}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zadania 1", "Zadania 1", "{87067EA9-CBCB-4DD4-A8D5-27672F2E3CF1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollectionsConsoleApp", "CollectionsConsoleApp\CollectionsConsoleApp.csproj", "{330C97C7-FBBA-E540-34B7-5327E888C7EA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollectionsConsoleApp", "2026\CollectionsConsoleApp\CollectionsConsoleApp.csproj", "{330C97C7-FBBA-E540-34B7-5327E888C7EA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenericTypesConsoleApp", "GenericTypesConsoleApp\GenericTypesConsoleApp.csproj", "{4B282A6A-CE8E-2859-CA3B-41AFC664B04E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenericTypesConsoleApp", "2026\GenericTypesConsoleApp\GenericTypesConsoleApp.csproj", "{4B282A6A-CE8E-2859-CA3B-41AFC664B04E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AboutObjectConsoleApp", "AboutObjectConsoleApp\AboutObjectConsoleApp.csproj", "{CF0D3B43-47D0-0565-980E-B298E5A53F64}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AboutObjectConsoleApp", "2025\AboutObjectConsoleApp\AboutObjectConsoleApp.csproj", "{CF0D3B43-47D0-0565-980E-B298E5A53F64}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqConsoleApp", "LinqConsoleApp\LinqConsoleApp.csproj", "{38CD7D0B-FDC5-F5F2-152A-F6888A294151}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqConsoleApp", "2026\LinqConsoleApp\LinqConsoleApp.csproj", "{38CD7D0B-FDC5-F5F2-152A-F6888A294151}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObjectConsoleApp", "ObjectConsoleApp\ObjectConsoleApp.csproj", "{DBE312CC-0755-565B-64B8-A95A901C6ACE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObjectConsoleApp", "2025\ObjectConsoleApp\ObjectConsoleApp.csproj", "{DBE312CC-0755-565B-64B8-A95A901C6ACE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolymorphismConsoleApp", "PolymorphismConsoleApp\PolymorphismConsoleApp.csproj", "{6AA675EE-ACD4-61FC-8340-B00E90054560}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolymorphismConsoleApp", "2026\PolymorphismConsoleApp\PolymorphismConsoleApp.csproj", "{6AA675EE-ACD4-61FC-8340-B00E90054560}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqPracticalTasksConsoleApp", "LinqPracticalTasksConsoleApp\LinqPracticalTasksConsoleApp.csproj", "{877C3868-15C3-F4EB-F6CA-1B98075D0FC8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqPracticalTasksConsoleApp", "2026\LinqPracticalTasksConsoleApp\LinqPracticalTasksConsoleApp.csproj", "{877C3868-15C3-F4EB-F6CA-1B98075D0FC8}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Podstawy", "Podstawy", "{393D5035-4A9B-4233-AF36-314EA695AC3D}"
 EndProject
@@ -101,41 +101,41 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MAUI", "MAUI", "{49688F03-9
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01", "01", "{9407A29F-2416-479D-A1A7-E0B54EDF5FCB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FirstMauiApp", "FirstMauiApp\FirstMauiApp.csproj", "{6037BB01-FE07-441E-B35D-9D0C36F3B140}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FirstMauiApp", "2026\FirstMauiApp\FirstMauiApp.csproj", "{6037BB01-FE07-441E-B35D-9D0C36F3B140}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02 SimpleCalculator", "02 SimpleCalculator", "{339EE5EE-1554-4E7A-B96A-C2E0DB912D09}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03 EventBlinding", "03 EventBlinding", "{7AE98F97-70F8-49AF-9241-48D6BFC1F0AB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventBlindingMauiApp", "EventBlindingMauiApp\EventBlindingMauiApp.csproj", "{CCC24530-26A8-4B8F-B202-17F5EF0CFB3D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventBlindingMauiApp", "2026\EventBlindingMauiApp\EventBlindingMauiApp.csproj", "{CCC24530-26A8-4B8F-B202-17F5EF0CFB3D}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04 SimpleBindingCalculator", "04 SimpleBindingCalculator", "{8DE39780-F839-40C0-B7C1-3F6B45615D4C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBindingCalculatorMauiApp", "SimpleBindingCalculatorMauiApp\SimpleBindingCalculatorMauiApp.csproj", "{B023EFFD-C895-4F8A-9F8B-5E631ACA3CD9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBindingCalculatorMauiApp", "2026\SimpleBindingCalculatorMauiApp\SimpleBindingCalculatorMauiApp.csproj", "{B023EFFD-C895-4F8A-9F8B-5E631ACA3CD9}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "05 Layouts", "05 Layouts", "{70806E7B-8D2E-4696-AC65-3C57BD670420}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayoutsMauiApp", "LayoutsMauiApp\LayoutsMauiApp.csproj", "{A692E2E7-4C43-4E06-B167-808749FF8982}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayoutsMauiApp", "2026\LayoutsMauiApp\LayoutsMauiApp.csproj", "{A692E2E7-4C43-4E06-B167-808749FF8982}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "06 Controls", "06 Controls", "{2BBCF910-BDD9-4826-AC39-F3CA96653B59}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlsMauiApp", "ControlsMauiApp\ControlsMauiApp.csproj", "{7C393384-7C34-4EC6-9005-EE63A56FE87A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlsMauiApp", "2026\ControlsMauiApp\ControlsMauiApp.csproj", "{7C393384-7C34-4EC6-9005-EE63A56FE87A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderCostCalculatorMauiApp", "OrderCostCalculatorMauiApp\OrderCostCalculatorMauiApp.csproj", "{859AB299-1AAD-4E5F-B8E7-380C83A6D0FE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderCostCalculatorMauiApp", "2026\OrderCostCalculatorMauiApp\OrderCostCalculatorMauiApp.csproj", "{859AB299-1AAD-4E5F-B8E7-380C83A6D0FE}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "07 Zadania", "07 Zadania", "{6AA2260C-56EB-4362-95CD-25A50DD33639}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingMauiApp", "HotelBookingMauiApp\HotelBookingMauiApp.csproj", "{69F00CC7-F9FD-4E74-B6A5-C4A1CEF88CC7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingMauiApp", "2026\HotelBookingMauiApp\HotelBookingMauiApp.csproj", "{69F00CC7-F9FD-4E74-B6A5-C4A1CEF88CC7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SportsEquipmentRentalMauiApp", "SportsEquipmentRentalMauiApp\SportsEquipmentRentalMauiApp.csproj", "{653D1968-421D-43D1-A651-9FC613D32B9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SportsEquipmentRentalMauiApp", "2026\SportsEquipmentRentalMauiApp\SportsEquipmentRentalMauiApp.csproj", "{653D1968-421D-43D1-A651-9FC613D32B9E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VocabularyFlashcardsMauiApp", "VocabularyFlashcardsMauiApp\VocabularyFlashcardsMauiApp.csproj", "{72960397-4B67-4374-A43A-6D11FFD59AF8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VocabularyFlashcardsMauiApp", "2026\VocabularyFlashcardsMauiApp\VocabularyFlashcardsMauiApp.csproj", "{72960397-4B67-4374-A43A-6D11FFD59AF8}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "08 Converters", "08 Converters", "{0066E0D7-845D-422D-8206-ACF63723DBCD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertersMauiApp", "ConvertersMauiApp\ConvertersMauiApp.csproj", "{083C49B2-5998-43FF-AAA6-A69193DB393D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertersMauiApp", "2026\ConvertersMauiApp\ConvertersMauiApp.csproj", "{083C49B2-5998-43FF-AAA6-A69193DB393D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertersPracticeMauiApp", "ConvertersPracticeMauiApp\ConvertersPracticeMauiApp.csproj", "{73E970F1-C372-4A84-B6CA-977406253AA2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertersPracticeMauiApp", "2026\ConvertersPracticeMauiApp\ConvertersPracticeMauiApp.csproj", "{73E970F1-C372-4A84-B6CA-977406253AA2}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Zadania", "Zadania", "{30F39DB5-5C6A-4CB0-807A-BDF1747ED2FC}"
 EndProject
